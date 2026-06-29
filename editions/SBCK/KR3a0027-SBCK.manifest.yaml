@@ -1,0 +1,34 @@
+canonical_identifier: bkk:krp/KR3a0027/SBCK/v1
+canonical_location: https://kanripo.org/bkk/KR3a0027/SBCK/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 張子語録
+  date: '2015-09-12 00:16:16.232210'
+  source:
+    repository: kanripo
+    path: KR3a0027
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3a0027_000-SBCK.yaml, hash: 'sha256:b56b79279ad79d2c1dc75e352049885ed1a3f5a80a852103af3767209dc04548'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3a0027_000-SBCK.markers.yaml, hash: 'sha256:8b637fcf77359129bc9a5a932918004f2c867b73d9943421cad13bdbb94fc237'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3a0027_SBCK_000-1a
+    span:
+    - body
+    - 0
+    - 14823
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:1e3a64560b41732584b9820e29d55228ff0b98ab2b0f8873614c58fe67a29862

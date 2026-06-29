@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR3a0027/v1
+canonical_location: https://kanripo.org/bkk/KR3a0027/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 張子語録
+  date: '2015-09-12 00:16:16.232210'
+  source:
+    repository: kanripo
+    path: KR3a0027
+  base_edition: SBCK
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: SBCK
+  label: 【四部叢刊】
+assets:
+  parts:
+  - {seq: 0, filename: KR3a0027_000.yaml, hash: 'sha256:95ae86c881a1c76263b5a564511731f186a49bd1be9a48b2bd4ce7f9a6bbbb8f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3a0027_000.markers.yaml, hash: 'sha256:83b89de4a976723a2dd9ef63b6651874a50e083453bf9f8ab0bec560d8f31270'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3a0027_SBCK_000-1a
+    span:
+    - body
+    - 0
+    - 14823
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:a484a83234401e7178e36bf349a73ffc4a7629ed825c69779b022bf03a92e16c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
