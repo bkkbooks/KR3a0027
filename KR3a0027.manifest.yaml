@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3a0027/v1
 canonical_location: https://kanripo.org/bkk/KR3a0027/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 張子語録
   date: '2015-09-12 00:16:16.232210'
@@ -20,9 +20,9 @@ editions:
   label: 【四部叢刊】
 assets:
   parts:
-  - {seq: 0, filename: KR3a0027_000.yaml, hash: 'sha256:bc7feb7f4326296c6e5d0dc21d6a7f3639c63170542475cb2d023d745de34098'}
+  - {seq: 0, filename: KR3a0027_000.yaml, hash: 'sha256:c218a9a8ddfcc3c0f2253e720ea2567ef0f3845a7bdc241454f325cdeba4992a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3a0027_000.markers.yaml, hash: 'sha256:7f964e79a9c5d56f10c56aada92e7f0066187f6f90bbff49b9c770e7b71c40e8'}
+  - {seq: 0, role: markers, filename: assets/KR3a0027_000.markers.yaml, hash: 'sha256:a6c18967b3f2a930d8cb75dd3fc2f3d67d1893f734301fe0c06846db13262d20'}
 table_of_contents:
 - ref:
     seq: 0
@@ -34,4 +34,7 @@ table_of_contents:
   label: juan 000
   type: section
   level: 1
-hash: sha256:c0fe440d0ed656e7d3b30fbf7e810bab1b968b64391f3c5b6a015fb4c2cb135d
+hash: sha256:80f5b6ccc97cd2cb2807c9b87308ec60b96715d2256bf1380385836b12ce5e8b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
